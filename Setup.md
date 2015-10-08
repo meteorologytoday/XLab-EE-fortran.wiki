@@ -15,4 +15,4 @@ to generate necessary files **A.bin**, **B.bin**, **C.bin**, **bc_init.bin**, an
 `>> touch debug_mode_2` (enable complete debug message)
 `>> ../../bin/diagnose < diag.txt`
 
-to diagnose the test file input. After finish, it should output ****
+to diagnose the test file input. After finish, it should output **eta-[BAROTROPIC]-A.bin**, **rchi-[BAROTROPIC]-O.bin**, **solver_a-sA.bin**, **solver_b-B.bin**, **solver_c-sC.bin**, and **result.txt**.
